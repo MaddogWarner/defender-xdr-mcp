@@ -19,11 +19,11 @@
     "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "@azure/msal-node": "^7.2.3",
-    "@azure/msal-node-extensions": "^5.6.3",
+    "@azure/msal-node": "^7.2.4",
+    "@azure/msal-node-extensions": "^5.6.4",
     "@modelcontextprotocol/node": "^2.1.2",
     "@modelcontextprotocol/server": "^2.4.0",
-    "jose": "^6.2.18",
+    "jose": "^6.3.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -32,7 +32,7 @@
     "@vitest/coverage-v8": "^4.1.10",
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "tsx": "^4.23.15",
     "typescript": "^6.0.0",
     "typescript-eslint": "^8.74.0",
